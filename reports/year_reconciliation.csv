@@ -1,0 +1,4 @@
+fiscal_year,state_file_sum_frauds,state_file_grand_total_frauds,year_file_frauds,diff_frauds_state_vs_year,state_file_sum_amount_crore,year_file_amount_crore,diff_amount_state_vs_year
+2018-19,52304.0,52304.0,,,149.39,,
+2019-20,73386.0,73386.0,73877.0,-491.0,244.02,266.0,-21.98
+2020-21,73988.0,73988.0,70283.0,3705.0,228.64,216.0,12.64

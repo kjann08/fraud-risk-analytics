@@ -1,0 +1,43 @@
+## Q1: National totals by year, with year-on-year change
+fiscal_year  frauds  amount_crore  frauds_yoy_pct  amount_yoy_pct
+    2018-19 52304.0        149.39             NaN             NaN
+    2019-20 73386.0        244.02            40.3            63.3
+    2020-21 73988.0        228.64             0.8            -6.3
+
+## Q2: Top 10 domestic states by fraud count in 2020-21, with share and cumulative share
+                              state  frauds  share_pct  cumulative_pct
+                        Maharashtra 27449.0       37.1            37.1
+National Capital Territory of Delhi  8435.0       11.4            48.5
+                            Haryana  5991.0        8.1            56.6
+                         Tamil Nadu  5585.0        7.5            64.2
+                            Gujarat  4746.0        6.4            70.6
+                          Karnataka  4371.0        5.9            76.5
+                      Uttar Pradesh  4130.0        5.6            82.1
+                          Telangana  2918.0        3.9            86.0
+                          Rajasthan  1574.0        2.1            88.1
+                        West Bengal  1471.0        2.0            90.1
+
+## Q3: Fastest-growing states in fraud count, 2018-19 to 2020-21 (bases under 50 excluded)
+         state  frauds_2018_19  frauds_2020_21  growth_pct
+         Bihar           151.0           871.0       476.8
+Madhya Pradesh           212.0           979.0       361.8
+        Kerala           212.0           956.0       350.9
+         Assam            87.0           377.0       333.3
+        Punjab           288.0          1226.0       325.7
+     Rajasthan           374.0          1574.0       320.9
+       Gujarat          1135.0          4746.0       318.1
+Andhra Pradesh           181.0           733.0       305.0
+     Telangana           974.0          2918.0       199.6
+   West Bengal           493.0          1471.0       198.4
+
+## Q4: Average value per fraud in rupees, national, by year
+fiscal_year  avg_value_per_fraud_inr
+    2018-19                  28562.0
+    2019-20                  33252.0
+    2020-21                  30902.0
+
+## Q5: Share of domestic frauds held by the top 3 states, by year
+fiscal_year  top3_share_pct
+    2018-19            69.2
+    2019-20            62.6
+    2020-21            56.6
