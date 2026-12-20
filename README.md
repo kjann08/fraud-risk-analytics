@@ -108,15 +108,25 @@ Outputs:
 
 ---
 
-## Power BI dashboard (to build)
+## Power BI dashboard
 
-Load `data/processed/powerbi_state_long.csv` as the main table. Each row is one state and fiscal year.
+The dashboard is in `fraudanalytics_dashboard.pbix`. It reads `data/processed/powerbi_state_long.csv` (one row per state and fiscal year, 108 rows) and a `state_summary` table with growth and share columns. The two tables are linked on state.
 
-- **Page 1, Overview:** three cards (total frauds, total amount in crore, average value per fraud), a line chart of frauds by fiscal year, and a year slicer. The cards show totals across all three years.
-- **Page 2, States:** a bar chart of the top 10 domestic states by frauds in 2020-21. Filters: `fiscal_year` = 2020-21, `is_overseas` = 0, top 10 by `Total Frauds`. Maharashtra leads with 27,449 frauds.
-- **Page 3, Growth:** a clustered bar chart of the same 10 states, with a bar for 2018-19 and a bar for 2020-21. Filters: `fiscal_year` = 2018-19 and 2020-21, `is_overseas` = 0, and the 10 states. Growth percentages are in `sql_results.txt` (Q3), not on this page.
+**Page 1, Overview:** three cards and a line chart of frauds by fiscal year. Across all three years the cards show about 200,000 frauds (199,678), Rs 622.05 crore and an average of Rs 31,150 per fraud. The line chart rises from 52,304 frauds in 2018-19 to 73,386 in 2019-20 and then levels off at 73,988 in 2020-21. Its vertical axis does not start at zero, so the rise looks steeper than it is.
 
-Take three screenshots for the repository.
+![Overview page](overview.png)
+
+**Page 2, States:** the top 10 domestic states by frauds in 2020-21. Filters: `fiscal_year` = 2020-21, `is_overseas` = 0, top 10 by `Total Frauds`. Maharashtra leads with 27,449 frauds, followed by Delhi (8,435) and Haryana (5,991).
+
+![States page](states.png)
+
+**Page 3, Growth:** the same 10 states, with one bar for 2018-19 (light blue) and one for 2020-21 (dark blue). Haryana fell while Delhi, Gujarat and Telangana rose. Growth percentages are in `reports/sql_results.txt` (Q3), not on this page.
+
+![Growth page](growth.png)
+
+**Source table:** the Power BI input, `powerbi_state_long` (108 rows).
+
+![Source table](tableview.png)
 
 ---
 
@@ -125,6 +135,8 @@ Take three screenshots for the repository.
 ```
 fraud-risk-analytics/
 ├── README.md
+├── fraudanalytics_dashboard.pbix   Power BI dashboard (three pages)
+├── overview.png, states.png, growth.png, tableview.png   dashboard screenshots
 ├── requirements.txt
 ├── data/
 │   ├── raw/                  source CSVs and simulated transactions
